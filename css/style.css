@@ -241,9 +241,9 @@ html, body {
 }
 
 .result-card {
-  background: rgba(2, 14, 51, 0.55);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: rgba(2, 14, 51, 0.12);
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(1px);
   border: 1px solid var(--gold);
   border-radius: 28px;
   padding: clamp(1.75rem, 6vw, 2.5rem) clamp(1.5rem, 6vw, 2.25rem) clamp(2rem, 6vw, 2.5rem);
